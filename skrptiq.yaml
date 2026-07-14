@@ -1,0 +1,46 @@
+# --- Identity ---
+id: "083e325f-d27f-46a8-a947-92e9345a60bb"
+name: "google-calendar-mcp"
+display_name: "Google Calendar MCP"
+description: "Google Calendar MCP server for reading and managing calendar events"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-google-calendar-mcp"
+category: "shared"
+tags:
+  - "shared"
+  - "service"
+dependencies: []
+
+requires:
+  permissions:
+    - "network:googleapis.com"
+    - "network:console.cloud.google.com"
+
+contents:
+  skills: 0
+  prompts: 0
+  workflows: 0
+  services: 1
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-14T11:25:24.258Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: ["network:console.cloud.google.com"]
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/google-calendar-mcp/security"
